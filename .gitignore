@@ -1,0 +1,155 @@
+# ============================================================
+# VITALASSET - Python / Streamlit / Data Science .gitignore
+# ============================================================
+
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# -------------------------
+# Virtual environments
+# -------------------------
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# -------------------------
+# Anaconda
+# -------------------------
+.conda/
+*.conda
+
+# -------------------------
+# Jupyter Notebook
+# -------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# -------------------------
+# VS Code
+# -------------------------
+.vscode/
+!.vscode/settings.json
+
+# -------------------------
+# PyCharm / IntelliJ
+# -------------------------
+.idea/
+*.iml
+
+# -------------------------
+# Operating System files
+# -------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------
+# Environment variables
+# IMPORTANT: Never commit secrets
+# -------------------------
+.env
+.env.*
+!.env.example
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+logs/
+
+# -------------------------
+# Python packaging
+# -------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# -------------------------
+# Testing / Coverage
+# -------------------------
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# -------------------------
+# Type checking
+# -------------------------
+.mypy_cache/
+.pyright/
+.ruff_cache/
+
+# -------------------------
+# Data science temporary files
+# -------------------------
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# -------------------------
+# Generated reports
+# -------------------------
+reports/generated/
+outputs/
+exports/
+
+# -------------------------
+# Machine Learning artifacts
+# -------------------------
+models/artifacts/
+models/checkpoints/
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# -------------------------
+# Streamlit
+# -------------------------
+.streamlit/secrets.toml
+
+# -------------------------
+# Local databases
+# -------------------------
+*.db
+*.sqlite
+*.sqlite3
+
+# -------------------------
+# Large/local datasets
+# -------------------------
+data/raw/*
+data/processed/*
+
+# Keep dataset documentation
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# -------------------------
+# Temporary uploads
+# -------------------------
+uploads/
+downloads/
+
+# -------------------------
+# OS / editor temporary files
+# -------------------------
+*.orig
+*.rej
